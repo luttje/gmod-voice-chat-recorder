@@ -54,7 +54,7 @@ const decodeOpusFrames = (buf, encoderState, id64) => {
   }
 
   const decompressedData = Buffer.concat(frames)
-  encoderState.stream.push(decompressedData)
+  encoderState.stream.write(decompressedData)
 }
 
 module.exports = {
