@@ -13,5 +13,8 @@
     "@discordjs/opus": "^0.11.0",
     "sherpa-onnx": "^2.0.3",
     "wav": "^1.0.2"
+  },
+  "overrides": {
+    "tar": "^7.5.23"
   }
 }
